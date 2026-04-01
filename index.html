@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TheCode1 - Beautiful AI & Web Development Solutions</title>
+    <meta name="description" content="TheCode1 provides cutting-edge AI development, web development, mobile apps, and cloud solutions with beautiful, user-friendly designs.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>TheCode1</h2>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link">Services <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#ai-development">AI Development Services</a>
+                            <a href="#ai-chatbot">AI Chatbot Development</a>
+                            <a href="#predictive-modeling">Predictive Modelling</a>
+                            <a href="#mobile-app">Mobile App Development</a>
+                            <a href="#chatgpt-integration">Chat GPT Integrations</a>
+                            <a href="#custom-software">Custom Software</a>
+                            <a href="#nlp">Natural Language Processing</a>
+                            <a href="#machine-learning">Machine Learning</a>
+                            <a href="#devops">DevOps</a>
+                            <a href="#computer-vision">Computer Vision</a>
+                            <a href="#web-development">Custom Web Development</a>
+                            <a href="#blockchain-development">Blockchain Development</a>
+                            <a href="#staff-augmentation">Staff Augmentation</a>
+                            <a href="#ui-ux">UI UX Design</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link">Industries <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#healthtech">HealthTech</a>
+                            <a href="#edtech">EdTech</a>
+                            <a href="#fintech">FinTech</a>
+                            <a href="#greentech">GreenTech</a>
+                            <a href="#iot">Internet of Things</a>
+                            <a href="#retail">Retail</a>
+                            <a href="#ai-diagnostics">AI Diagnostics</a>
+                            <a href="#ecommerce">E-Commerce</a>
+                            <a href="#smart-healthcare">Smart Healthcare</a>
+                            <a href="#hipaa">HIPAA Compliance</a>
+                        </div>
+                    </div>
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link">Company <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#about">About Us</a>
+                            <a href="#life">Life at TheCode1</a>
+                        </div>
+                    </div>
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link">Resource <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="#blogs">Blogs</a>
+                            <a href="#gallery">Gallery</a>
+                            <a href="#careers">Careers</a>
+                        </div>
+                    </div>
+                    <a href="#contact" class="nav-link">Contact Us</a>
+                </div>
+                <div class="nav-contact">
+                    <span>+92-319-642-7980</span>
+                    <button class="btn-ask-gpt">Ask TheCode1 GPT</button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to TheCode1</h1>
+                <p class="hero-subtitle">Your trusted partner in AI development, web solutions, and digital innovation.<br>We create beautiful, intelligent applications that drive business success.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})">Get Started Today</button>
+                    <button class="btn-secondary" onclick="document.getElementById('portfolio').scrollIntoView({behavior: 'smooth'})">View Our Work</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partnership Banner -->
+    <section class="partnership-banner">
+        <div class="container">
+            <h2>TheCode1 Partners with Leading Banks for Financial Innovation with AI</h2>
+            <button class="btn-outline">Learn More</button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="main-content">
+        <div class="container">
+            <div class="content-header">
+                <h2>Drive Unstoppable Business Success Through AI!</h2>
+                <p>Maximize your business potential with our exceptional AI Development Services. Our customer-centric and passionate team of engineers is committed to delivering tailored solutions that exceed your expectations.</p>
+                <p>We leverage our expertise in machine learning, deep learning, and AI development to deliver exceptional solutions in NLP, computer vision, predictive analytics, generative AI, AI chatbot development, and more.</p>
+                <p>Our AI-based solutions offer a clear pathway to success, helping businesses improve decision-making, automate operations, save time, and boost profits. Partner with TheCode1 – AI Experts, to seamlessly integrate, scale, and access data-driven insights, leading to exceptional business outcomes.</p>
+                <button class="btn-primary">Get A Free Quote</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio">
+        <div class="container">
+            <div class="portfolio-header">
+                <h2 class="portfolio-title">Witness the Impact from the Successful Implementation of Our Projects</h2>
+                <p class="portfolio-subtitle">Explore our comprehensive portfolio of successful projects across various industries and technologies</p>
+                
+                <div class="portfolio-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-label">Industries Served</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-filters">
+                    <button class="portfolio-filter-btn active" data-filter="all">All Projects</button>
+                    <button class="portfolio-filter-btn" data-filter="ai">AI & ML</button>
+                    <button class="portfolio-filter-btn" data-filter="healthcare">Healthcare</button>
+                    <button class="portfolio-filter-btn" data-filter="ecommerce">E-Commerce</button>
+                    <button class="portfolio-filter-btn" data-filter="education">Education</button>
+                    <button class="portfolio-filter-btn" data-filter="security">Security</button>
+                </div>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Portfolio projects will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries Section -->
+    <section class="industries">
+        <div class="container">
+            <div class="industries-header">
+                <h2 class="industries-title">Industries We Serve</h2>
+                <p class="industries-subtitle">Click any industry to see a brief explanation and how TheCode1 helps leaders in that space.</p>
+            </div>
+            <div class="industries-grid">
+                <div class="industry-card" onclick="scrollToContactForm('ai-development')">
+                    <div class="industry-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>HealthTech</h3>
+                    <p>Revolutionary healthcare solutions with AI-powered diagnostics, patient management systems, and telemedicine platforms.</p>
+                    <ul>
+                        <li>AI Diagnostics</li>
+                        <li>Smart Healthcare</li>
+                        <li>HIPAA Compliance</li>
+                        <li>Patient Management</li>
+                    </ul>
+                </div>
+
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>EdTech</h3>
+                    <p>Transform education with intelligent learning platforms, personalized tutoring systems, and virtual classroom solutions.</p>
+                    <ul>
+                        <li>Learning Management Systems</li>
+                        <li>AI Tutoring</li>
+                        <li>Virtual Classrooms</li>
+                        <li>Assessment Tools</li>
+                    </ul>
+                </div>
+
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3>FinTech</h3>
+                    <p>Secure financial technology solutions including mobile banking, payment processing, and fraud detection systems.</p>
+                    <ul>
+                        <li>Mobile Banking</li>
+                        <li>Payment Processing</li>
+                        <li>Fraud Detection</li>
+                        <li>Blockchain Solutions</li>
+                    </ul>
+                </div>
+
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>GreenTech</h3>
+                    <p>Sustainable technology solutions for environmental monitoring, energy management, and carbon footprint tracking.</p>
+                    <ul>
+                        <li>Energy Management</li>
+                        <li>Environmental Monitoring</li>
+                        <li>Carbon Tracking</li>
+                        <li>Sustainability Analytics</li>
+                    </ul>
+                </div>
+
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Internet of Things</h3>
+                    <p>Smart IoT solutions for home automation, industrial monitoring, and connected device management.</p>
+                    <ul>
+                        <li>Smart Home Systems</li>
+                        <li>Industrial IoT</li>
+                        <li>Device Management</li>
+                        <li>Real-time Monitoring</li>
+                    </ul>
+                </div>
+
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Retail & E-Commerce</h3>
+                    <p>Advanced e-commerce platforms with AI recommendations, inventory management, and customer analytics.</p>
+                    <ul>
+                        <li>E-commerce Platforms</li>
+                        <li>AI Recommendations</li>
+                        <li>Inventory Management</li>
+                        <li>Customer Analytics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Showcase Section -->
+    <section class="services-showcase">
+        <div class="container">
+            <div class="services-showcase-header">
+                <h2 class="showcase-title">Our Complete Service Portfolio</h2>
+                <p class="showcase-subtitle">Explore our comprehensive range of technology solutions tailored for modern businesses</p>
+                
+                <div class="services-filter">
+                    <button class="filter-btn active" data-filter="all">All Services</button>
+                    <button class="filter-btn" data-filter="ai">AI & ML</button>
+                    <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+                    <button class="filter-btn" data-filter="fintech">FinTech</button>
+                    <button class="filter-btn" data-filter="iot">IoT & Tech</button>
+                    <button class="filter-btn" data-filter="commerce">Commerce</button>
+                </div>
+                
+                <div class="services-search">
+                    <input type="text" id="serviceSearch" placeholder="Search services..." class="search-input">
+                    <i class="fas fa-search search-icon"></i>
+                </div>
+            </div>
+            
+            <div class="services-portfolio">
+                <div class="service-showcase-card" data-service="ai-development" onclick="scrollToContactForm('ai-development')">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Development</h3>
+                    <p>Build intelligent applications with cutting-edge AI technologies including machine learning, natural language processing, and computer vision.</p>
+                    <ul>
+                        <li>Machine Learning Models</li>
+                        <li>Natural Language Processing</li>
+                        <li>Computer Vision</li>
+                        <li>Predictive Analytics</li>
+                    </ul>
+                    <button class="btn-primary">Get Quote</button>
+                </div>
+
+                <div class="service-showcase-card" data-service="web-development" onclick="scrollToContactForm('web-development')">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Create stunning, responsive websites and web applications with modern technologies and frameworks.</p>
+                    <ul>
+                        <li>Responsive Design</li>
+                        <li>Performance Optimization</li>
+                        <li>SEO Friendly</li>
+                        <li>Modern Frameworks</li>
+                    </ul>
+                    <button class="btn-primary">Get Quote</button>
+                </div>
+
+                <div class="service-showcase-card" data-service="mobile-app" onclick="scrollToContactForm('mobile-app')">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Development</h3>
+                    <p>Develop native and cross-platform mobile applications for iOS and Android with optimal performance.</p>
+                    <ul>
+                        <li>iOS & Android</li>
+                        <li>Cross-Platform</li>
+                        <li>Native Performance</li>
+                        <li>App Store Optimization</li>
+                    </ul>
+                    <button class="btn-primary">Get Quote</button>
+                </div>
+
+                <div class="service-showcase-card" data-service="devops" onclick="scrollToContactForm('devops')">
+                    <div class="service-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3>Cloud Solutions</h3>
+                    <p>Scalable cloud infrastructure and deployment solutions with AWS, Azure, and Google Cloud.</p>
+                    <ul>
+                        <li>AWS & Azure</li>
+                        <li>Auto Scaling</li>
+                        <li>Security</li>
+                        <li>Cost Optimization</li>
+                    </ul>
+                    <button class="btn-primary">Get Quote</button>
+                </div>
+
+                <div class="service-showcase-card" data-service="ai-chatbot" onclick="scrollToContactForm('ai-chatbot')">
+                    <div class="service-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>AI Chatbot Development</h3>
+                    <p>Intelligent chatbots that engage in human-like dialogue and provide 24/7 customer support.</p>
+                    <ul>
+                        <li>Smart Dialogue</li>
+                        <li>Task Automation</li>
+                        <li>24/7 Support</li>
+                        <li>Multi-language</li>
+                    </ul>
+                    <button class="btn-primary">Get Quote</button>
+                </div>
+
+                <div class="service-showcase-card" data-service="chatgpt-integration" onclick="scrollToContactForm('chatgpt-integration')">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>ChatGPT Integration</h3>
+                    <p>Integrate advanced AI capabilities into your business processes with ChatGPT and OpenAI solutions.</p>
+                    <ul>
+                        <li>NLP Integration</li>
+                        <li>Personalized Support</li>
+                        <li>Task Automation</li>
+                        <li>Competitive Advantage</li>
+                    </ul>
+                    <button class="btn-primary">Get Quote</button>
+                </div>
+
+                <div class="service-showcase-card" data-service="blockchain-development" onclick="scrollToContactForm('blockchain-development')">
+                    <div class="service-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Blockchain Development</h3>
+                    <p>Build secure, decentralized applications with smart contracts, DeFi protocols, and NFT marketplaces.</p>
+                    <ul>
+                        <li>Smart Contracts</li>
+                        <li>DeFi Applications</li>
+                        <li>NFT Marketplaces</li>
+                        <li>Token Development</li>
+                    </ul>
+                    <button class="btn-primary">Get Quote</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2>Interactive Service Explorer</h2>
+            <div class="services-grid">
+                <div class="service-card" data-service="ai-development" onclick="scrollToContactForm('ai-development')">
+                    <div class="service-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Development</h3>
+                    <p>At TheCode1, innovation meets intelligence. Our team of experts utilizes cutting-edge technologies to craft custom AI solutions that seamlessly integrate with your unique requirements, revolutionizing how you operate.</p>
+                    <ul class="service-benefits">
+                        <li><strong>Cutting-Edge Expertise:</strong> Our team of experts is proficient in utilizing the latest technologies to develop custom AI solutions tailored to your needs.</li>
+                        <li><strong>Seamless Integration:</strong> We are dedicated to seamlessly integrating our AI solutions with your existing infrastructure, ensuring a smooth transition.</li>
+                        <li><strong>Comprehensive AI Development Services:</strong> From machine learning to natural language processing, our AI Development Services elevate your organization's capabilities.</li>
+                        <li><strong>Empowering Organizational Capabilities:</strong> Our mission is to empower organizations like yours to not only adapt but thrive in the dynamic landscape of AI technology.</li>
+                    </ul>
+                    <button class="btn-outline">Get Quote</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>AI Chatbot Development</h3>
+                    <p>Our AI Chatbot Development Services are designed to transform customer interactions for businesses. We specialize in crafting intelligent chatbots that engage in human-like dialogue.</p>
+                    <ul class="service-benefits">
+                        <li><strong>Smart Dialogue:</strong> We specialize in crafting chatbots capable of engaging in intelligent conversations. Our chatbots are designed to understand user queries and provide relevant responses.</li>
+                        <li><strong>Task Automation:</strong> Our chatbots excel in automating tasks, streamlining processes, and reducing manual intervention. It significantly improves efficiency.</li>
+                        <li><strong>24/7 Customer Support:</strong> With our AI chatbot solutions, businesses can offer round-the-clock customer support. Our chatbots are available 24/7, providing instant assistance to customers.</li>
+                        <li><strong>Elevated Online Presence:</strong> Experience the future of customer interaction and elevate your brand's online presence with our AI Chatbot Services today.</li>
+                    </ul>
+                    <button class="btn-outline">Read More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>ChatGPT Integration</h3>
+                    <p>Elevate user experiences by leveraging our ChatGPT Integration Services into your business processes. It enables you to leverage the advanced capabilities of NLP and ML to provide more intuitive and personalized interactions for your customers.</p>
+                    <ul class="service-benefits">
+                        <li><strong>Revolutionize Business Operations:</strong> Revolutionize your business operations and reach newer levels of success with our ChatGPT Integration Services.</li>
+                        <li><strong>Functionality Enhancement:</strong> Enhance the functionality of your existing software platforms by leveraging the power of NLP and ML.</li>
+                        <li><strong>Personalized Customer Support:</strong> With our ChatGPT Integration Services, you can offer personalized customer support to increase user satisfaction.</li>
+                        <li><strong>Task Automation & Competitive Advantage:</strong> Automate repetitive tasks with ChatGPT Integration and thrive in a highly competitive business landscape.</li>
+                    </ul>
+                    <button class="btn-outline">Read More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Machine & Deep Learning</h3>
+                    <p>Machine Learning (ML) has transformed numerous industries, with the ML market forecasted to soar to $204.30 billion by 2024. Leveraging our proficiency in AI development solutions, we harness the power of machine and deep learning to create innovative systems.</p>
+                    <ul class="service-benefits">
+                        <li><strong>Client-Centric Approach:</strong> Our seasoned ML engineers collaborate closely with clients to understand their challenges, goals, and requirements.</li>
+                        <li><strong>Adaptive Systems Development:</strong> We develop systems that not only solve today's challenges but also adapt and evolve to meet the evolving needs of our clients.</li>
+                        <li><strong>Machine Learning Development Excellence:</strong> We leverage advanced algorithms and techniques to build robust models that drive actionable insights.</li>
+                        <li><strong>Next-Gen Solutions:</strong> With our expertise in Machine Learning Development Services, we develop future-proof solutions that are affordable, flexible, and scalable.</li>
+                    </ul>
+                    <button class="btn-outline">Read More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Computer Vision</h3>
+                    <p>At TheCode1, we help businesses maximize their profits by leveraging our advanced Computer Vision Services. Our Computer Vision systems identify objects and detect patterns by analyzing digital photos and videos.</p>
+                    <ul class="service-benefits">
+                        <li><strong>More Efficient and Accurate:</strong> Our Computer Vision systems leverage advanced image processing, pattern recognition, and ML techniques to offer unparalleled accuracy.</li>
+                        <li><strong>Operational Streamlining:</strong> Businesses can streamline their operations significantly by implementing our Computer Vision solutions.</li>
+                        <li><strong>Insight Generation:</strong> Our Computer Vision systems extract meaningful information to empower businesses to gain valuable insights from visual data.</li>
+                        <li><strong>More Opportunities:</strong> Businesses can unlock new opportunities across various industries with our tailored Computer Vision solutions.</li>
+                    </ul>
+                    <button class="btn-outline">Read More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Big Data Analytics</h3>
+                    <p>Benefit your data-driven business from actionable insights and improved decision-making with our Big Data Analytics Services. Our experienced team of data specialists offers an extensive range of data analytics services crafted to drive the growth of your business.</p>
+                    <ul class="service-benefits">
+                        <li><strong>Data Handling:</strong> Our approach involves processing, storing, and analyzing massive amounts of data from diverse sources using specialized tools and techniques.</li>
+                        <li><strong>Customizable Dashboards:</strong> We offer customizable dashboards and reports that enable your business to visualize data that makes sense for your business objectives.</li>
+                        <li><strong>Tailored Services:</strong> Whether your business operates in finance or any other sector, our Big Data Analytics services can be customized to suit your unique needs.</li>
+                        <li><strong>Business Advancement:</strong> Our services enable your business to leverage data effectively, enabling you to make smarter decisions.</li>
+                    </ul>
+                    <button class="btn-outline">Read More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Predictive Modeling</h3>
+                    <p>At TheCode1, we offer innovative Predictive Modeling Services for your business. Our Predictive Modeling services help you to make better decisions, anticipate market trends, identify potential risks and opportunities, and remain agile.</p>
+                    <ul class="service-benefits">
+                        <li><strong>Informed Decision-Making:</strong> Our Predictive Modeling services enable businesses to make better decisions by leveraging data-driven insights.</li>
+                        <li><strong>Risk and Opportunity Identification:</strong> Businesses can identify potential opportunities and risks through our Predictive Modeling Services.</li>
+                        <li><strong>Agility and Adaptability:</strong> Our services equip businesses with the agility to respond to changing market conditions and optimize operations effectively.</li>
+                        <li><strong>Drive Business Success:</strong> Whether you are looking to improve forecasting accuracy or enhance operational efficiency, our solutions deliver tangible results and drive business success.</li>
+                    </ul>
+                    <button class="btn-outline">Read More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Custom Software Development</h3>
+                    <p>With over 10 years of experience, TheCode1 is a reliable custom software development company that transforms your unique ideas into reality. Our Custom Software Development Services will give you a competitive edge in your industry.</p>
+                    <ul class="service-benefits">
+                        <li><strong>Client-Oriented Approach:</strong> Our software developers prioritize client satisfaction and deliver solutions that meet your business objectives.</li>
+                        <li><strong>Agile Practices:</strong> We utilize agile practices and leverage modern technologies to drive efficiency and innovation in our development processes.</li>
+                        <li><strong>Transparent Partnership:</strong> We prioritize transparency in all our interactions and maintain open communication throughout the development process.</li>
+                        <li><strong>Scalable Solutions:</strong> Our custom software solutions are designed to scale with your business growth and evolving requirements.</li>
+                    </ul>
+                    <button class="btn-outline">Read More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Blockchain Development</h3>
+                    <p>Transform your business with cutting-edge blockchain solutions. Our expert developers create secure, decentralized applications that revolutionize industries and provide unprecedented transparency and security.</p>
+                    <ul class="service-benefits">
+                        <li><strong>Smart Contract Development:</strong> We develop secure, audited smart contracts for various blockchain platforms including Ethereum, Binance Smart Chain, and Polygon.</li>
+                        <li><strong>DeFi Applications:</strong> Build decentralized finance solutions including DEXs, yield farming protocols, lending platforms, and liquidity pools.</li>
+                        <li><strong>NFT Marketplaces:</strong> Create custom NFT platforms with minting, trading, and auction capabilities for digital art, gaming, and collectibles.</li>
+                        <li><strong>Enterprise Blockchain:</strong> Implement private and consortium blockchains for supply chain management, identity verification, and secure data sharing.</li>
+                        <li><strong>Cryptocurrency Wallets:</strong> Develop secure multi-chain wallets with advanced features like staking, swapping, and portfolio management.</li>
+                        <li><strong>Token Development:</strong> Create custom tokens (ERC-20, ERC-721, ERC-1155) and launch comprehensive tokenomics strategies.</li>
+                        <li><strong>Cross-Chain Solutions:</strong> Build bridges and interoperability solutions to connect different blockchain networks seamlessly.</li>
+                        <li><strong>Blockchain Consulting:</strong> Strategic guidance on blockchain adoption, technology selection, and implementation roadmap.</li>
+                    </ul>
+                    <button class="btn-outline">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Hear from our satisfied clients about their experience working with TheCode1</p>
+            </div>
+            <div class="testimonials-grid" id="testimonials-container">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"TheCode1 transformed our business with their AI solutions. The results exceeded our expectations and our customer satisfaction has never been higher."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Sarah Johnson</strong>
+                        <span>CEO, TechCorp</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Professional, innovative, and reliable. TheCode1 delivered an exceptional web application that has streamlined our operations significantly."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Michael Chen</strong>
+                        <span>CTO, InnovateLab</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Outstanding mobile app development. TheCode1's team understood our vision and brought it to life with cutting-edge technology."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Emily Rodriguez</strong>
+                        <span>Product Manager, StartupX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blogs Section -->
+    <section class="blogs">
+        <div class="container">
+            <h2>Blogs & Articles</h2>
+            <div class="blogs-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/4F46E5/FFFFFF?text=AI+Voice+Detection" alt="AI Voice Detection">
+                    </div>
+                    <div class="blog-content">
+                        <h3>How to Detect AI Voices - An Ultimate Guide</h3>
+                        <p class="blog-date">January 20, 2025</p>
+                        <p>As artificial intelligence is getting better with each passing day, it is supercharging audio deepfakes and causing robocall scams, financial frauds, voice cloning, and more...</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/10B981/FFFFFF?text=AI+Business+Ideas" alt="AI Business Ideas">
+                    </div>
+                    <div class="blog-content">
+                        <h3>7 Lucrative AI Business Ideas for Entrepreneurs</h3>
+                        <p class="blog-date">January 15, 2025</p>
+                        <p>Artificial intelligence is shifting from novelty to necessity. In the current business landscape, entrepreneurs are finding incredible opportunities...</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x250/F59E0B/FFFFFF?text=Generative+AI" alt="Generative AI">
+                    </div>
+                    <div class="blog-content">
+                        <h3>How Generative AI is Impacting E-commerce Platforms</h3>
+                        <p class="blog-date">January 10, 2025</p>
+                        <p>Generative artificial intelligence continues to be one of the most transformative technologies in the digital landscape...</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Find answers to common questions about our services and development process</p>
+            </div>
+            <div class="faq-grid" id="faq-container">
+                <div class="faq-item">
+                    <h3>What technologies do you specialize in?</h3>
+                    <p>We specialize in modern web technologies including React, Vue.js, Node.js, Python, AI/ML frameworks like TensorFlow and PyTorch, cloud platforms like AWS and Azure, and mobile development with React Native and Flutter.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How long does a typical project take?</h3>
+                    <p>Project timelines vary based on complexity. Simple websites typically take 2-4 weeks, while complex applications can take 3-6 months. We provide detailed timelines during the consultation phase.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Do you provide ongoing support?</h3>
+                    <p>Yes! We offer comprehensive maintenance and support packages to ensure your application continues to perform optimally. This includes bug fixes, updates, security patches, and feature enhancements.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What is your development process?</h3>
+                    <p>We follow an agile development methodology with regular check-ins, iterative development, and continuous testing. Our process includes discovery, design, development, testing, and deployment phases.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Ready to transform your business with our AI and development services? Contact us today for a free consultation.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Muhammad Ahmad</h4>
+                            <p>Lead Developer & AI Specialist</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+92-319-642-7980</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>softwarehub6427980@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>KoheNoor Phase 1, Faisalabad<br>Pakistan<br>Remote Services Available Worldwide</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h3>Request a Quote</h3>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Company/Organization</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interested In *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="ai-development">AI Development Services</option>
+                                <option value="ai-chatbot">AI Chatbot Development</option>
+                                <option value="predictive-modeling">Predictive Modelling</option>
+                                <option value="mobile-app">Mobile App Development</option>
+                                <option value="chatgpt-integration">Chat GPT Integrations</option>
+                                <option value="custom-software">Custom Software</option>
+                                <option value="nlp">Natural Language Processing</option>
+                                <option value="machine-learning">Machine Learning</option>
+                                <option value="devops">DevOps</option>
+                                <option value="computer-vision">Computer Vision</option>
+                                <option value="web-development">Custom Web Development</option>
+                                <option value="blockchain-development">Blockchain Development</option>
+                                <option value="staff-augmentation">Staff Augmentation</option>
+                                <option value="ui-ux">UI UX Design</option>
+                                <option value="consultation">General Consultation</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="budget">Project Budget</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select budget range</option>
+                                <option value="under-5k">Under $5,000</option>
+                                <option value="5k-10k">$5,000 - $10,000</option>
+                                <option value="10k-25k">$10,000 - $25,000</option>
+                                <option value="25k-50k">$25,000 - $50,000</option>
+                                <option value="50k-plus">$50,000+</option>
+                                <option value="discuss">Let's discuss</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="timeline">Project Timeline</label>
+                            <select id="timeline" name="timeline">
+                                <option value="">Select timeline</option>
+                                <option value="asap">ASAP</option>
+                                <option value="1-month">Within 1 month</option>
+                                <option value="2-3-months">2-3 months</option>
+                                <option value="3-6-months">3-6 months</option>
+                                <option value="6-months-plus">6+ months</option>
+                                <option value="flexible">Flexible</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Project Details *</label>
+                            <textarea id="message" name="message" placeholder="Please describe your project requirements, goals, and any specific features you need..." required></textarea>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="btn-primary" onclick="openGmail()">
+                                <i class="fas fa-envelope"></i> Send via Gmail
+                            </button>
+                            <button type="button" class="btn-secondary" onclick="openEmailClient()">
+                                <i class="fas fa-mail-bulk"></i> Send via Email Client
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TheCode1</h3>
+                    <p>Shaping technology for the future</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#predictive-modeling">Predictive Modelling</a></li>
+                        <li><a href="#chatgpt-integration">Chat GPT Integration</a></li>
+                        <li><a href="#nlp">Natural Language Processing</a></li>
+                        <li><a href="#machine-learning">Machine Learning</a></li>
+                        <li><a href="#computer-vision">Computer Vision</a></li>
+                        <li><a href="#big-data">Big Data Analytics</a></li>
+                        <li><a href="#blockchain-development">Blockchain Development</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Get In Touch</h4>
+                    <p><i class="fas fa-user"></i> Muhammad Ahmad</p>
+                    <p><i class="fas fa-phone"></i> +92-319-642-7980</p>
+                    <p><i class="fas fa-envelope"></i> softwarehub6427980@gmail.com</p>
+                    <div class="locations">
+                        <p><i class="fas fa-map-marker-alt"></i> KoheNoor Phase 1, Faisalabad</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Pakistan</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Remote Services Available</p>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Join Our Newsletter</h4>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                    <button class="btn-ask-gpt">Got Questions? Ask TheCode1 GPT</button>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 TheCode1. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#careers">Career</a>
+                    <a href="#privacy">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
